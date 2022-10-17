@@ -1,0 +1,3 @@
+# Sabendo que o professor tem dificuldade de memorizar, informe como ele descobriu a cadeira em que houve a troca de alunos e qual a disciplina de cada um. 
+
+na Ilustração 2, o a tabela esta organizada por linha 4 + 2 ou seja 4 alunos de matemática e 2 de português em uma linha e na linha seguinte inverte, vai 4 alunos de português e 2 de matemática, na linha em questão, havia ficado 3 de português e três de matemática, por isso ele estranhou.
